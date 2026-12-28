@@ -1,10 +1,14 @@
 {
  "meta": {
   "generated": "2026-12-28",
-  "total": 112,
-  "hosted": 112,
-  "total_bytes": 381660687,
-  "note": "S/A档样片Release直链，video src直挂（无CORS不可fetch）；文件名=media_id脱敏命名"
+  "total": 430,
+  "hosted": 429,
+  "total_bytes": 1748992394,
+  "releases": [
+   "media-v1",
+   "media-v2"
+  ],
+  "note": "S/A档样片Release直链（v1+v2全量），video src直挂（无CORS不可fetch）；文件名=media_id脱敏命名；missing条目url=null如实标注"
  },
  "items": [
   {
@@ -2004,6 +2008,6043 @@
    "height": 720,
    "status": "已托管可播",
    "action": "copy"
+  },
+  {
+   "media_id": "e2660dc72504",
+   "title": "launch-film",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t046",
+    "tool_name": "blender-agents",
+    "cluster": "3D场景引擎",
+    "guess": "blender-agents"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e2660dc72504.mp4",
+   "size_bytes": 24871073,
+   "duration_s": 258.944,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "259fd5bb046d",
+   "title": "physics-all-lecture-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/259fd5bb046d.mp4",
+   "size_bytes": 18452728,
+   "duration_s": 692.567,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "5f27078472d7",
+   "title": "source",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t026",
+    "tool_name": "fast-anything + fast-anything-v3（多目录合并）",
+    "cluster": "性能优化判官",
+    "guess": "fast-anything"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5f27078472d7.mp4",
+   "size_bytes": 2536938,
+   "duration_s": 29.467,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ec529938933c",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t159",
+    "tool_name": "aetherviz-video",
+    "cluster": "代码渲染视频引擎",
+    "guess": "aetherviz-video"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ec529938933c.mp4",
+   "size_bytes": 1901083,
+   "duration_s": 30.005,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "4ddfa5e5ee89",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t140",
+    "tool_name": "heli-6-types + heli-motion-sample（多目录合并，无根报告/子报告）",
+    "cluster": "动效风格库",
+    "guess": "heli-motion-sample"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4ddfa5e5ee89.mp4",
+   "size_bytes": 1974760,
+   "duration_s": 30.1,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "561e5466762b",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t163",
+    "tool_name": "blackboard-videos（无根报告，2 子报告）",
+    "cluster": "白板手绘视频",
+    "guess": "blackboard-videos"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/561e5466762b.mp4",
+   "size_bytes": 2118558,
+   "duration_s": 30.184,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "215bb8c6d9c9",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t178",
+    "tool_name": "Knox Clips 方法（knox-sample+knox-replica+knox-video-method.md 合并）",
+    "cluster": "火柴人简笔视频",
+    "guess": "knox-sample"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/215bb8c6d9c9.mp4",
+   "size_bytes": 1911246,
+   "duration_s": 46.1,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "9bb67dffa6f4",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t198",
+    "tool_name": "timeless-moments-sample",
+    "cluster": "K12/英语视频*",
+    "guess": "timeless-moments-sample"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9bb67dffa6f4.mp4",
+   "size_bytes": 2326675,
+   "duration_s": 48.2,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "038b254dfcc3",
+   "title": "raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t106",
+    "tool_name": "MengTo Skills",
+    "cluster": "Agent治理",
+    "guess": "mengto-skills"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/038b254dfcc3.mp4",
+   "size_bytes": 3741322,
+   "duration_s": 52.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "8ae274fcff02",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t168",
+    "tool_name": "english-learning-sample",
+    "cluster": "火柴人简笔视频",
+    "guess": "english-learning-sample"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8ae274fcff02.mp4",
+   "size_bytes": 5260728,
+   "duration_s": 56.667,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ad257e74d531",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t182",
+    "tool_name": "ok-rea-video",
+    "cluster": "实拍素材组装",
+    "guess": "ok-rea-video"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ad257e74d531.mp4",
+   "size_bytes": 6197823,
+   "duration_s": 57.472,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ba92db50fdc5",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t206",
+    "tool_name": "yuwen-shouzhu-daitu",
+    "cluster": "模板讲解视频",
+    "guess": "yuwen-shouzhu-daitu"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ba92db50fdc5.mp4",
+   "size_bytes": 3678277,
+   "duration_s": 57.867,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "b4311a97ec55",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t169",
+    "tool_name": "english-silent-letters",
+    "cluster": "火柴人简笔视频",
+    "guess": "english-silent-letters"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/b4311a97ec55.mp4",
+   "size_bytes": 3942548,
+   "duration_s": 58.667,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "4a3b3f1305e8",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12-explainer-sample-20261225"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4a3b3f1305e8.mp4",
+   "size_bytes": 3027503,
+   "duration_s": 66.5,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "a254b7079537",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "nano-code2video-test"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a254b7079537.mp4",
+   "size_bytes": 4617139,
+   "duration_s": 72.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "8d097a889763",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t178",
+    "tool_name": "Knox Clips 方法（knox-sample+knox-replica+knox-video-method.md 合并）",
+    "cluster": "火柴人简笔视频",
+    "guess": "knox-replica"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8d097a889763.mp4",
+   "size_bytes": 4064528,
+   "duration_s": 90.933,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "448dd582579b",
+   "title": "stripe-frozen-explainer",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-explainer-director-20261227"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/448dd582579b.mp4",
+   "size_bytes": 2685386,
+   "duration_s": 30.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "edf1aef0054b",
+   "title": "mengto-kuajing-20261227",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t106",
+    "tool_name": "MengTo Skills",
+    "cluster": "Agent治理",
+    "guess": "mengto"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/edf1aef0054b.mp4",
+   "size_bytes": 4384828,
+   "duration_s": 52.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "28538726d289",
+   "title": "archimedes-123-video-v2-20261213",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "archimedes"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/28538726d289.mp4",
+   "size_bytes": 3468681,
+   "duration_s": 110.509,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "5a754e054711",
+   "title": "buoyancy-video-20261214",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "buoyancy"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5a754e054711.mp4",
+   "size_bytes": 2292763,
+   "duration_s": 121.5,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "421b59453e10",
+   "title": "raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer-video"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/421b59453e10.mp4",
+   "size_bytes": 4907162,
+   "duration_s": 55.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "3453cb05b3cb",
+   "title": "stripe-frozen-stickman-a",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-explainer-director2-20261227"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3453cb05b3cb.mp4",
+   "size_bytes": 3126103,
+   "duration_s": 30.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "e2f563a6edbd",
+   "title": "kuajing-chargeback-cleanvector-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e2f563a6edbd.mp4",
+   "size_bytes": 4790967,
+   "duration_s": 54.467,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "bc7426ff96a3",
+   "title": "buoyancy-video-v2-20261214",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "buoyancy"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/bc7426ff96a3.mp4",
+   "size_bytes": 2393251,
+   "duration_s": 122.049,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "6b0d768ce7ea",
+   "title": "product-hyperframes-trial-l11",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6b0d768ce7ea.mp4",
+   "size_bytes": 713093,
+   "duration_s": 4.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d838c8013bc9",
+   "title": "kuajing-pacific-cosmos-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d838c8013bc9.mp4",
+   "size_bytes": 5253879,
+   "duration_s": 54.467,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "aa6ab0d9f7ae",
+   "title": "stripe-beifeng-baseline-lux-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/aa6ab0d9f7ae.mp4",
+   "size_bytes": 5438770,
+   "duration_s": 62.3,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4484f61b53bc",
+   "title": "product-fox-demo",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t180",
+    "tool_name": "make-the-film",
+    "cluster": "导演分镜编排",
+    "guess": "make-the-film"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4484f61b53bc.mp4",
+   "size_bytes": 1234112,
+   "duration_s": 12.0,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "6e2fbccdfd0a",
+   "title": "kuajing-receipt-diorama-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6e2fbccdfd0a.mp4",
+   "size_bytes": 5218214,
+   "duration_s": 57.533,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "1aa935773461",
+   "title": "stripe-beifeng-sample-v2-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1aa935773461.mp4",
+   "size_bytes": 4381895,
+   "duration_s": 71.339,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "59a1ba84bf44",
+   "title": "product-promo",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t186",
+    "tool_name": "OpenMotion",
+    "cluster": "代码渲染视频引擎",
+    "guess": "openmotion"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/59a1ba84bf44.mp4",
+   "size_bytes": 1114681,
+   "duration_s": 20.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e23b762f4693",
+   "title": "stripe-beifeng-sample-v3-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e23b762f4693.mp4",
+   "size_bytes": 4755073,
+   "duration_s": 71.339,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "4ce91084b719",
+   "title": "kuajing-huanjie-nano-code2video-20261227",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4ce91084b719.mp4",
+   "size_bytes": 4503360,
+   "duration_s": 72.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "5716679914df",
+   "title": "product-hyperframes-full",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5716679914df.mp4",
+   "size_bytes": 1994671,
+   "duration_s": 36.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "781be69d0edb",
+   "title": "stripe-beifeng-explainer3d-20261226",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/781be69d0edb.mp4",
+   "size_bytes": 8674887,
+   "duration_s": 71.933,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "00bc0d60493e",
+   "title": "kuajing-huanjie-shipai-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/00bc0d60493e.mp4",
+   "size_bytes": 8370737,
+   "duration_s": 74.9,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "e6fa11042e89",
+   "title": "product-manim-full",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e6fa11042e89.mp4",
+   "size_bytes": 2937536,
+   "duration_s": 36.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0fc58b6f3e9b",
+   "title": "stripe-beifeng-explainer-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0fc58b6f3e9b.mp4",
+   "size_bytes": 5806246,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "6c72aa7aabfd",
+   "title": "kuajing-huanjie-shipai-9x16-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6c72aa7aabfd.mp4",
+   "size_bytes": 5959256,
+   "duration_s": 74.9,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "134adc111adc",
+   "title": "product-manim-polish",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/134adc111adc.mp4",
+   "size_bytes": 3787014,
+   "duration_s": 36.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "c86818b2241f",
+   "title": "stripe-beifeng-explainer2-20261226",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c86818b2241f.mp4",
+   "size_bytes": 4674822,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "c8353f005f03",
+   "title": "kuajing-huanjie-explainer-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c8353f005f03.mp4",
+   "size_bytes": 2924191,
+   "duration_s": 78.033,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "ab3dab9296af",
+   "title": "product-sketchnote-full",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ab3dab9296af.mp4",
+   "size_bytes": 6924099,
+   "duration_s": 36.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9b669b390d70",
+   "title": "stripe-beifeng-sample-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9b669b390d70.mp4",
+   "size_bytes": 6075322,
+   "duration_s": 72.0,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "38456b84547f",
+   "title": "kuajing-huanjie-lemo-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/38456b84547f.mp4",
+   "size_bytes": 2460018,
+   "duration_s": 78.767,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "6004ceda6d17",
+   "title": "product-v4-narration",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6004ceda6d17.mp4",
+   "size_bytes": 3118668,
+   "duration_s": 36.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a1ac047321bf",
+   "title": "stripe-beifeng-sample-v4-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a1ac047321bf.mp4",
+   "size_bytes": 5514992,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "0be8b75a8c79",
+   "title": "raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "实拍素材组装",
+    "guess": "kuajing-huanjie-samples"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0be8b75a8c79.mp4",
+   "size_bytes": 1937725,
+   "duration_s": 78.033,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "a5febe39a309",
+   "title": "product-hyperframes-full-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t188",
+    "tool_name": "product-hyperframes-trial",
+    "cluster": "代码渲染视频引擎",
+    "guess": "product-hyperframes-full"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a5febe39a309.mp4",
+   "size_bytes": 1997456,
+   "duration_s": 36.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "8ee7e32b0e4b",
+   "title": "stripe-beifeng-sample-v5-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8ee7e32b0e4b.mp4",
+   "size_bytes": 4379463,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "638fe62c71ce",
+   "title": "video-only",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product-sketchnote-full"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/638fe62c71ce.mp4",
+   "size_bytes": 1202077,
+   "duration_s": 36.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "2c3d8348fbab",
+   "title": "silent-fcc",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-sample-20261225"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2c3d8348fbab.mp4",
+   "size_bytes": 4669117,
+   "duration_s": 72.0,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4da756b913a5",
+   "title": "video",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product-v4-narration"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4da756b913a5.mp4",
+   "size_bytes": 3478501,
+   "duration_s": 36.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "fd13268f1a0c",
+   "title": "ip-02-stripe-unauthorized-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip-02-stripe-unauthorized"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/fd13268f1a0c.mp4",
+   "size_bytes": 3685366,
+   "duration_s": 86.067,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "2c11db41e97d",
+   "title": "product-manim-polish-silent",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t189",
+    "tool_name": "product-manim-trial",
+    "cluster": "代码渲染视频引擎",
+    "guess": "product-manim-polish"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2c11db41e97d.mp4",
+   "size_bytes": 2439740,
+   "duration_s": 36.029,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ccad9420099c",
+   "title": "ip-02-stripe-unauthorized",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ccad9420099c.mp4",
+   "size_bytes": 3681505,
+   "duration_s": 86.067,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "dddf8b0f5794",
+   "title": "product-full-qm",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t189",
+    "tool_name": "product-manim-trial",
+    "cluster": "代码渲染视频引擎",
+    "guess": "product-manim-full"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/dddf8b0f5794.mp4",
+   "size_bytes": 1600647,
+   "duration_s": 36.229,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "bb0540325704",
+   "title": "raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-explainer3d"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/bb0540325704.mp4",
+   "size_bytes": 8676938,
+   "duration_s": 71.933,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "94356a9b7793",
+   "title": "cinetic-product-sample-20261217",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t164",
+    "tool_name": "cinetic",
+    "cluster": "代码渲染视频引擎",
+    "guess": "cinetic"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/94356a9b7793.mp4",
+   "size_bytes": 2579073,
+   "duration_s": 42.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "f0fefc13cb6e",
+   "title": "raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-explainer"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f0fefc13cb6e.mp4",
+   "size_bytes": 4940013,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "5e8606d059c7",
+   "title": "silent",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-explainer2"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5e8606d059c7.mp4",
+   "size_bytes": 3755503,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "68f61b35f06f",
+   "title": "out",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-sample-v4-full"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/68f61b35f06f.mp4",
+   "size_bytes": 5517371,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "400db62dddd3",
+   "title": "out",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stripe-sample-v5"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/400db62dddd3.mp4",
+   "size_bytes": 4378435,
+   "duration_s": 72.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "1c7c882bfd1b",
+   "title": "fframes-cjk-test-20261224",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t172",
+    "tool_name": "fframes",
+    "cluster": "代码渲染视频引擎",
+    "guess": "fframes"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1c7c882bfd1b.mp4",
+   "size_bytes": 393511,
+   "duration_s": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "227c1716186d",
+   "title": "08-axis-rescale-shock",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "08"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/227c1716186d.mp4",
+   "size_bytes": 83593,
+   "duration_s": 5.2,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b5f5ffa248c9",
+   "title": "03-scanline-annotate",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "03"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/b5f5ffa248c9.mp4",
+   "size_bytes": 110931,
+   "duration_s": 5.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "15718e2319e9",
+   "title": "06-focus-dim-spotlight",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "06"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/15718e2319e9.mp4",
+   "size_bytes": 215400,
+   "duration_s": 6.4,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e9336680eeb1",
+   "title": "cinetic-cjk-subtitle-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t164",
+    "tool_name": "cinetic",
+    "cluster": "代码渲染视频引擎",
+    "guess": "cinetic"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e9336680eeb1.mp4",
+   "size_bytes": 203653,
+   "duration_s": 7.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7787dd0eb03f",
+   "title": "motionmaxxing-sample-20261226",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未公开归类",
+    "guess": "motionmaxxing"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7787dd0eb03f.mp4",
+   "size_bytes": 3905647,
+   "duration_s": 8.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f4349797cb66",
+   "title": "papercraft-shouzhudaitu-16x9-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t145",
+    "tool_name": "Papercraft",
+    "cluster": "动效风格库",
+    "guess": "papercraft"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f4349797cb66.mp4",
+   "size_bytes": 2796205,
+   "duration_s": 8.0,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8989183f224d",
+   "title": "effectcraft-sample-20261226",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t136",
+    "tool_name": "effectcraft",
+    "cluster": "代码渲染视频引擎",
+    "guess": "effectcraft"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8989183f224d.mp4",
+   "size_bytes": 617318,
+   "duration_s": 3.0,
+   "width": 640,
+   "height": 360,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f1cff1d60e25",
+   "title": "f1cff1d60e25",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f1cff1d60e25.mp4",
+   "size_bytes": 771468,
+   "duration_s": 3.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "2413f8f4cf2a",
+   "title": "fframes-cjk-test-h264-20261224",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t172",
+    "tool_name": "fframes",
+    "cluster": "代码渲染视频引擎",
+    "guess": "fframes"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2413f8f4cf2a.mp4",
+   "size_bytes": 1115589,
+   "duration_s": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0a3a36e8833d",
+   "title": "ip-07-trial-s01-deai",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0a3a36e8833d.mp4",
+   "size_bytes": 542008,
+   "duration_s": 5.004,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6c622210cbd7",
+   "title": "light-quarks-proof-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "light"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6c622210cbd7.mp4",
+   "size_bytes": 101113,
+   "duration_s": 5.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "57d769e37d2c",
+   "title": "openscreen-sample-20261226",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "openscreen"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/57d769e37d2c.mp4",
+   "size_bytes": 192727,
+   "duration_s": 8.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c85b11cad223",
+   "title": "papercraft-shouzhudaitu-9x16-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t145",
+    "tool_name": "Papercraft",
+    "cluster": "动效风格库",
+    "guess": "papercraft"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c85b11cad223.mp4",
+   "size_bytes": 2167650,
+   "duration_s": 8.0,
+   "width": 540,
+   "height": 960,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b9c7acce39fd",
+   "title": "en-g-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/b9c7acce39fd.mp4",
+   "size_bytes": 452614,
+   "duration_s": 9.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "093680736c66",
+   "title": "zh-h-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/093680736c66.mp4",
+   "size_bytes": 703161,
+   "duration_s": 9.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8cfc063e380d",
+   "title": "explainer-geyuan-pi-16x9-1080p-v2-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8cfc063e380d.mp4",
+   "size_bytes": 1636788,
+   "duration_s": 14.6,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7026b7a9bb7a",
+   "title": "cinetic-pulsepay-en-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t164",
+    "tool_name": "cinetic",
+    "cluster": "代码渲染视频引擎",
+    "guess": "cinetic"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7026b7a9bb7a.mp4",
+   "size_bytes": 3689829,
+   "duration_s": 24.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a6a9609f3235",
+   "title": "hook-vertical-1080x1920",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "hook"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a6a9609f3235.mp4",
+   "size_bytes": 2467486,
+   "duration_s": 30.4,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ff3f183fff9a",
+   "title": "physics-projectile-video-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ff3f183fff9a.mp4",
+   "size_bytes": 1975052,
+   "duration_s": 78.377,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "5ab033e5000a",
+   "title": "chem-ammonia-video-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5ab033e5000a.mp4",
+   "size_bytes": 3736737,
+   "duration_s": 82.055,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "f5f52302743e",
+   "title": "lever-principle-video-v2-20261213",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "lever"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f5f52302743e.mp4",
+   "size_bytes": 1640903,
+   "duration_s": 85.657,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ffe4030727cb",
+   "title": "douyin-pilot-v2-21tian-20261225",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "douyin"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ffe4030727cb.mp4",
+   "size_bytes": 3518853,
+   "duration_s": 85.848,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6da3890d5d81",
+   "title": "math-geyuan-video-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6da3890d5d81.mp4",
+   "size_bytes": 2052581,
+   "duration_s": 88.876,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "0989a0b80174",
+   "title": "master-horizontal-1920x1080",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "master"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0989a0b80174.mp4",
+   "size_bytes": 6866133,
+   "duration_s": 133.2,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f32d6cf23f0d",
+   "title": "f32d6cf23f0d",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f32d6cf23f0d.mp4",
+   "size_bytes": 232333,
+   "duration_s": 4.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "3cda4bde3a02",
+   "title": "ip-07-trial-s01-drawtalk",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3cda4bde3a02.mp4",
+   "size_bytes": 549205,
+   "duration_s": 5.004,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c0b3a3e87351",
+   "title": "effectcraft-film-20261226",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t136",
+    "tool_name": "effectcraft",
+    "cluster": "代码渲染视频引擎",
+    "guess": "effectcraft"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c0b3a3e87351.mp4",
+   "size_bytes": 4950545,
+   "duration_s": 8.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "668a886047bb",
+   "title": "light-conduit-proof-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "light"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/668a886047bb.mp4",
+   "size_bytes": 206040,
+   "duration_s": 8.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "194841d7bae4",
+   "title": "en-h-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/194841d7bae4.mp4",
+   "size_bytes": 365013,
+   "duration_s": 9.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "33945ceed205",
+   "title": "zh-i-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/33945ceed205.mp4",
+   "size_bytes": 831901,
+   "duration_s": 9.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "eccbd8afc71b",
+   "title": "explainer-geyuan-pi-16x9-540p-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/eccbd8afc71b.mp4",
+   "size_bytes": 944326,
+   "duration_s": 14.6,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "39ee225f3429",
+   "title": "hook-vertical-1080x1920",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "hook"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/39ee225f3429.mp4",
+   "size_bytes": 2447869,
+   "duration_s": 34.667,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4ce363024895",
+   "title": "physics-projectile-video-v2-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4ce363024895.mp4",
+   "size_bytes": 2023934,
+   "duration_s": 80.659,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "d018bf759150",
+   "title": "chem-ammonia-video-v2-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d018bf759150.mp4",
+   "size_bytes": 2545462,
+   "duration_s": 86.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "30500ff405cf",
+   "title": "douyin-pilot-v4-sanwen-20261225",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "douyin"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/30500ff405cf.mp4",
+   "size_bytes": 8622615,
+   "duration_s": 87.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "f26b8af8c32b",
+   "title": "math-geyuan-video-v2-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f26b8af8c32b.mp4",
+   "size_bytes": 1883276,
+   "duration_s": 88.876,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "f99fda710afa",
+   "title": "master-horizontal-1920x1080",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "master"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f99fda710afa.mp4",
+   "size_bytes": 5665113,
+   "duration_s": 138.333,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "f4a22f28e64d",
+   "title": "ip-07-trial-s01-handboard",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f4a22f28e64d.mp4",
+   "size_bytes": 598544,
+   "duration_s": 5.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e01829cc3ffa",
+   "title": "en-i-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e01829cc3ffa.mp4",
+   "size_bytes": 950734,
+   "duration_s": 9.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b662c2a17abe",
+   "title": "light-wavefield-proof-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "light"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/b662c2a17abe.mp4",
+   "size_bytes": 1768397,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "9158f24f6be8",
+   "title": "zh-g-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9158f24f6be8.mp4",
+   "size_bytes": 1319306,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "24a01676c829",
+   "title": "explainer-geyuan-pi-16x9-540p-v2-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/24a01676c829.mp4",
+   "size_bytes": 929231,
+   "duration_s": 14.6,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d9a493172683",
+   "title": "douyin-pilot-v3-diancha-20261225",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "douyin"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d9a493172683.mp4",
+   "size_bytes": 2974692,
+   "duration_s": 87.4,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "65c80b1687b0",
+   "title": "physics-projectile-video-v3-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/65c80b1687b0.mp4",
+   "size_bytes": 2215844,
+   "duration_s": 120.137,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "1117baf392e1",
+   "title": "chem-ethanol-video-v3-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1117baf392e1.mp4",
+   "size_bytes": 3729982,
+   "duration_s": 121.639,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "709b5a82ab09",
+   "title": "math-euler-video-beam-20261218-fix20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/709b5a82ab09.mp4",
+   "size_bytes": 3711698,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "26668f1386d9",
+   "title": "26668f1386d9",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/26668f1386d9.mp4",
+   "size_bytes": 1383102,
+   "duration_s": 5.056,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0cbfff09344a",
+   "title": "ip-07-trial-s01-continuous3d",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0cbfff09344a.mp4",
+   "size_bytes": 2275898,
+   "duration_s": 9.5,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "62831f11bcb3",
+   "title": "en-brk-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/62831f11bcb3.mp4",
+   "size_bytes": 1837424,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "28b8c8db5542",
+   "title": "zh-j-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/28b8c8db5542.mp4",
+   "size_bytes": 2337001,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "517e639acc9d",
+   "title": "explainer-geyuan-pi-9x16-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/517e639acc9d.mp4",
+   "size_bytes": 805547,
+   "duration_s": 14.6,
+   "width": 540,
+   "height": 960,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8eecfdf49ec1",
+   "title": "light-gsap-proof-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "light"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8eecfdf49ec1.mp4",
+   "size_bytes": 345760,
+   "duration_s": 15.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ac53f7b19ccd",
+   "title": "douyin-pilot-v1-jufalv-20261225",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "douyin"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ac53f7b19ccd.mp4",
+   "size_bytes": 6564567,
+   "duration_s": 88.8,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "d3dee4ee1a77",
+   "title": "chem-ethanol-video-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d3dee4ee1a77.mp4",
+   "size_bytes": 5009291,
+   "duration_s": 121.713,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "8619ef19fee8",
+   "title": "math-euler-video-beam-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8619ef19fee8.mp4",
+   "size_bytes": 7780243,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "38aac165de7f",
+   "title": "physics-resistance-video-c2-20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/38aac165de7f.mp4",
+   "size_bytes": 6290310,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d69e6f47ab83",
+   "title": "d69e6f47ab83",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d69e6f47ab83.mp4",
+   "size_bytes": 692245,
+   "duration_s": 6.217,
+   "width": 2160,
+   "height": 2160,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4d33440bf5a3",
+   "title": "ip-07-trial-s01-realfootage",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4d33440bf5a3.mp4",
+   "size_bytes": 5462281,
+   "duration_s": 9.5,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "56ea0086bc3d",
+   "title": "en-cir-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/56ea0086bc3d.mp4",
+   "size_bytes": 1860996,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0bd8729e1718",
+   "title": "zh-k-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0bd8729e1718.mp4",
+   "size_bytes": 1549496,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6aa2f99c9a45",
+   "title": "explainer-geyuan-pi-9x16-v2-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6aa2f99c9a45.mp4",
+   "size_bytes": 785191,
+   "duration_s": 14.6,
+   "width": 540,
+   "height": 960,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7e7fc0168531",
+   "title": "chem-ethanol-video-v2-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7e7fc0168531.mp4",
+   "size_bytes": 2392714,
+   "duration_s": 121.713,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "f6e3bdc1daf8",
+   "title": "math-euler-video-c2-20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f6e3bdc1daf8.mp4",
+   "size_bytes": 5108064,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9a094888ac19",
+   "title": "physics-resistance-video-c2-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9a094888ac19.mp4",
+   "size_bytes": 6020216,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "abcae3cfd865",
+   "title": "abcae3cfd865",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/abcae3cfd865.mp4",
+   "size_bytes": 1480345,
+   "duration_s": 8.433,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f484874a2646",
+   "title": "ip-07-trial-s01-whiteboardhost",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f484874a2646.mp4",
+   "size_bytes": 1245522,
+   "duration_s": 9.5,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "acc8d0076b7b",
+   "title": "en-detective-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/acc8d0076b7b.mp4",
+   "size_bytes": 1385267,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ccba8248cc4c",
+   "title": "zh-l-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ccba8248cc4c.mp4",
+   "size_bytes": 3076551,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d77f334673e0",
+   "title": "math-euler-video-c2-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d77f334673e0.mp4",
+   "size_bytes": 6721162,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1945d45980e8",
+   "title": "chem-ammonia-video-v3-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1945d45980e8.mp4",
+   "size_bytes": 4345110,
+   "duration_s": 134.38,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "7c8a20680799",
+   "title": "physics-resistance-video-d7-20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7c8a20680799.mp4",
+   "size_bytes": 5525570,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "207b441b2d0a",
+   "title": "ip-07-trial-s02-realfootage",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/207b441b2d0a.mp4",
+   "size_bytes": 7448649,
+   "duration_s": 9.5,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "4f285207cf07",
+   "title": "4f285207cf07",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4f285207cf07.mp4",
+   "size_bytes": 452275,
+   "duration_s": 9.515,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a53a6a54e4e8",
+   "title": "en-gam-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a53a6a54e4e8.mp4",
+   "size_bytes": 1250697,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9392fef30c7c",
+   "title": "zh-m-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9392fef30c7c.mp4",
+   "size_bytes": 1595487,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8f444075ba20",
+   "title": "math-euler-video-v3-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8f444075ba20.mp4",
+   "size_bytes": 2680870,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "c67f80fff4bd",
+   "title": "physics-resistance-video-d7-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c67f80fff4bd.mp4",
+   "size_bytes": 5373720,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "00bbb8f72b1f",
+   "title": "chem-ethanol-video-beam-20261218-page-fix20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/00bbb8f72b1f.mp4",
+   "size_bytes": 8617117,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "c461d3110ff8",
+   "title": "en-mag-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c461d3110ff8.mp4",
+   "size_bytes": 2952087,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9d2fa43c02dc",
+   "title": "zh-n-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9d2fa43c02dc.mp4",
+   "size_bytes": 3478936,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "05a05650a07b",
+   "title": "05a05650a07b",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/05a05650a07b.mp4",
+   "size_bytes": 766511,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8b099ade70cf",
+   "title": "ip-03-cart-abandonment",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8b099ade70cf.mp4",
+   "size_bytes": 2117742,
+   "duration_s": 40.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "da250ade515b",
+   "title": "math-euler-video-v4-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/da250ade515b.mp4",
+   "size_bytes": 2631090,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "dfa4078c681b",
+   "title": "physics-resistance-video-v2circuit-20261218-fix20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/dfa4078c681b.mp4",
+   "size_bytes": 7724900,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "c0f3bd60b1f8",
+   "title": "chem-ethanol-video-beam-20261218-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c0f3bd60b1f8.mp4",
+   "size_bytes": 8007560,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f57f5325fefa",
+   "title": "en-pirate-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f57f5325fefa.mp4",
+   "size_bytes": 1338759,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "201eff82a921",
+   "title": "zh-o-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/201eff82a921.mp4",
+   "size_bytes": 2231439,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e31d54d475e4",
+   "title": "e31d54d475e4",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e31d54d475e4.mp4",
+   "size_bytes": 519084,
+   "duration_s": 16.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "31068c48ba77",
+   "title": "ip-07-lock-fx-finance",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/31068c48ba77.mp4",
+   "size_bytes": 6366571,
+   "duration_s": 55.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8cc66c798f28",
+   "title": "math-euler-video-v41-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8cc66c798f28.mp4",
+   "size_bytes": 4793454,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "8eefd2011a88",
+   "title": "physics-resistance-video-v2circuit-20261218-page-fix20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8eefd2011a88.mp4",
+   "size_bytes": 7647728,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "159e7957b140",
+   "title": "chem-ethanol-video-beam-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/159e7957b140.mp4",
+   "size_bytes": 7292430,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "9f28c643100b",
+   "title": "en-r6-edt-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9f28c643100b.mp4",
+   "size_bytes": 289314,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e34a8186ee2c",
+   "title": "zh-r6-p-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e34a8186ee2c.mp4",
+   "size_bytes": 589599,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d00454311c87",
+   "title": "d00454311c87",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d00454311c87.mp4",
+   "size_bytes": 2967750,
+   "duration_s": 19.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a66a4bd4d957",
+   "title": "ip-07-lock-fx-realfootage",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a66a4bd4d957.mp4",
+   "size_bytes": 5651692,
+   "duration_s": 55.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "5fe96cd9322e",
+   "title": "math-euler-video-v42-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5fe96cd9322e.mp4",
+   "size_bytes": 4858328,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "1d52ee496d9d",
+   "title": "physics-resistance-video-v2circuit-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1d52ee496d9d.mp4",
+   "size_bytes": 6596065,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "2af94bba35fc",
+   "title": "chem-ethanol-video-c2-20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2af94bba35fc.mp4",
+   "size_bytes": 4409500,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "243eecec9f77",
+   "title": "en-r6-ker-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/243eecec9f77.mp4",
+   "size_bytes": 220284,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "19b1b1dae24f",
+   "title": "zh-r6-q-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/19b1b1dae24f.mp4",
+   "size_bytes": 484283,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7dc67e1be798",
+   "title": "7dc67e1be798",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7dc67e1be798.mp4",
+   "size_bytes": 330258,
+   "duration_s": 20.333,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "adf296b936fa",
+   "title": "ip-07-lock-fx",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/adf296b936fa.mp4",
+   "size_bytes": 2114715,
+   "duration_s": 55.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "0bf6d1c7c07e",
+   "title": "math-euler-video-void-20261222-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0bf6d1c7c07e.mp4",
+   "size_bytes": 5561295,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a95ef29c1ee1",
+   "title": "physics-resistance-video-v3-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a95ef29c1ee1.mp4",
+   "size_bytes": 5286442,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ee37d0eb36d9",
+   "title": "chem-ethanol-video-c2-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ee37d0eb36d9.mp4",
+   "size_bytes": 5059503,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "340db4f4e5f7",
+   "title": "en-r6-pun-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/340db4f4e5f7.mp4",
+   "size_bytes": 207471,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e52dfa7713cb",
+   "title": "zh-r6-r-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e52dfa7713cb.mp4",
+   "size_bytes": 662858,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1bc9b2d90124",
+   "title": "1bc9b2d90124",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1bc9b2d90124.mp4",
+   "size_bytes": 2449532,
+   "duration_s": 21.717,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0ef4f8e3ffa7",
+   "title": "ip-08-settlement-cashflow",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0ef4f8e3ffa7.mp4",
+   "size_bytes": 8400711,
+   "duration_s": 62.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "1e095d8230c6",
+   "title": "math-euler-video-void-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1e095d8230c6.mp4",
+   "size_bytes": 6214235,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ffdc6412c062",
+   "title": "physics-resistance-video-v4-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ffdc6412c062.mp4",
+   "size_bytes": 5684015,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "9a0622c3c537",
+   "title": "chem-ethanol-video-v4-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9a0622c3c537.mp4",
+   "size_bytes": 5808409,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "3c05e504ccb4",
+   "title": "en-r6-read-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3c05e504ccb4.mp4",
+   "size_bytes": 240057,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1f2529df551a",
+   "title": "zh-r6-s-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1f2529df551a.mp4",
+   "size_bytes": 679880,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "469f5152e3d8",
+   "title": "469f5152e3d8",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/469f5152e3d8.mp4",
+   "size_bytes": 1094698,
+   "duration_s": 22.5,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c69f8318ecdb",
+   "title": "ip-01-three-layers",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c69f8318ecdb.mp4",
+   "size_bytes": 2910660,
+   "duration_s": 69.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "62ef2302750a",
+   "title": "math-euler-video-voidb-20261223-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/62ef2302750a.mp4",
+   "size_bytes": 6486503,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d155277322c2",
+   "title": "physics-resistance-video-v41-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d155277322c2.mp4",
+   "size_bytes": 5707391,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "1432c79d3224",
+   "title": "chem-ethanol-video-v41-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1432c79d3224.mp4",
+   "size_bytes": 4895433,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "a05a4b57899c",
+   "title": "en-r6-typ-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a05a4b57899c.mp4",
+   "size_bytes": 269034,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "06479fee1200",
+   "title": "zh-r6-t-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/06479fee1200.mp4",
+   "size_bytes": 436298,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "11dc8625e73f",
+   "title": "11dc8625e73f",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/11dc8625e73f.mp4",
+   "size_bytes": 569691,
+   "duration_s": 22.6,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0d9ca214ab4e",
+   "title": "ip-04-shopify-payments-china",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0d9ca214ab4e.mp4",
+   "size_bytes": 3205125,
+   "duration_s": 81.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "3021c83b0baa",
+   "title": "math-euler-video-voidb-20261223",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3021c83b0baa.mp4",
+   "size_bytes": 7609391,
+   "duration_s": 130.667,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b7efb7c9a31f",
+   "title": "physics-resistance-video-v42-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/b7efb7c9a31f.mp4",
+   "size_bytes": 5894486,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "17fdeb2e4e3b",
+   "title": "chem-ethanol-video-v42-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/17fdeb2e4e3b.mp4",
+   "size_bytes": 5060808,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "0555248bbe38",
+   "title": "en-r6b-asm-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0555248bbe38.mp4",
+   "size_bytes": 459085,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "80f7ad858287",
+   "title": "zh-r6b-u-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/80f7ad858287.mp4",
+   "size_bytes": 324123,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "04f7343196e4",
+   "title": "04f7343196e4",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/04f7343196e4.mp4",
+   "size_bytes": 1133133,
+   "duration_s": 24.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1bbde3e96f7e",
+   "title": "ip-05-paypal-21-days",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1bbde3e96f7e.mp4",
+   "size_bytes": 2835607,
+   "duration_s": 81.7,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "fccd47281a56",
+   "title": "math-euler-video-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/fccd47281a56.mp4",
+   "size_bytes": 4682670,
+   "duration_s": 130.813,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "50b4fb0fb3fe",
+   "title": "physics-resistance-video-v43-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/50b4fb0fb3fe.mp4",
+   "size_bytes": 5616022,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "f5127c28d482",
+   "title": "chem-ethanol-video-v43-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f5127c28d482.mp4",
+   "size_bytes": 5093111,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "6dfc39d82f33",
+   "title": "en-r6b-pig-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6dfc39d82f33.mp4",
+   "size_bytes": 1041010,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8094d44e6d98",
+   "title": "zh-r6b-v-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8094d44e6d98.mp4",
+   "size_bytes": 342344,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "2565daad6dba",
+   "title": "2565daad6dba",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2565daad6dba.mp4",
+   "size_bytes": 1315850,
+   "duration_s": 24.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ee29e6196816",
+   "title": "ip-10-channel-comparison",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ee29e6196816.mp4",
+   "size_bytes": 8908112,
+   "duration_s": 86.283,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "59a89b99fff9",
+   "title": "math-euler-video-v2-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/59a89b99fff9.mp4",
+   "size_bytes": 2750974,
+   "duration_s": 130.813,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "9465b2677b5a",
+   "title": "physics-resistance-video-v44-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9465b2677b5a.mp4",
+   "size_bytes": 5636790,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "a2c46abbb942",
+   "title": "chem-ethanol-video-void-20261222-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a2c46abbb942.mp4",
+   "size_bytes": 4335635,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4aacf6f7b981",
+   "title": "en-r6b-stk-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4aacf6f7b981.mp4",
+   "size_bytes": 438883,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f2096ec23fee",
+   "title": "zh-r6b-w-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/f2096ec23fee.mp4",
+   "size_bytes": 232797,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8fcc88c95160",
+   "title": "8fcc88c95160",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8fcc88c95160.mp4",
+   "size_bytes": 540735,
+   "duration_s": 24.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "fda1b537170b",
+   "title": "ip-09-high-risk-categories",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/fda1b537170b.mp4",
+   "size_bytes": 11083625,
+   "duration_s": 94.26,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "8a433b9948b5",
+   "title": "physics-resistance-video-void-20261222-fix2",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8a433b9948b5.mp4",
+   "size_bytes": 5393567,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "020ec8783d4e",
+   "title": "chem-ethanol-video-void-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/020ec8783d4e.mp4",
+   "size_bytes": 4911175,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9e14bc8b0575",
+   "title": "en-r6b-trn-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9e14bc8b0575.mp4",
+   "size_bytes": 271927,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "76c640681988",
+   "title": "zh-r6b-x-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/76c640681988.mp4",
+   "size_bytes": 348257,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ddba0e834be7",
+   "title": "ddba0e834be7",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ddba0e834be7.mp4",
+   "size_bytes": 709221,
+   "duration_s": 24.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d43c681a24fc",
+   "title": "physics-resistance-video-void-20261222-fix3",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d43c681a24fc.mp4",
+   "size_bytes": 5321796,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "19ddcb001bce",
+   "title": "chem-ethanol-video-voidb-20261223-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/19ddcb001bce.mp4",
+   "size_bytes": 4427457,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0e3b2d7fce0b",
+   "title": "en-r6c-one-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0e3b2d7fce0b.mp4",
+   "size_bytes": 196422,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "79b15830c3e1",
+   "title": "zh-r6c-bau-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/79b15830c3e1.mp4",
+   "size_bytes": 326939,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1a39caa0dd3d",
+   "title": "1a39caa0dd3d",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1a39caa0dd3d.mp4",
+   "size_bytes": 666062,
+   "duration_s": 29.969,
+   "width": 640,
+   "height": 360,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1bccc9725e1d",
+   "title": "physics-resistance-video-void-20261222-page-fix2",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1bccc9725e1d.mp4",
+   "size_bytes": 5476959,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "078ab25f70db",
+   "title": "chem-ethanol-video-voidb-20261223",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/078ab25f70db.mp4",
+   "size_bytes": 5134829,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "dedce133146c",
+   "title": "en-r6c-web-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/dedce133146c.mp4",
+   "size_bytes": 218162,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ab19f542beab",
+   "title": "zh-r6c-bng-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ab19f542beab.mp4",
+   "size_bytes": 380155,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a4b53ea032fa",
+   "title": "a4b53ea032fa",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a4b53ea032fa.mp4",
+   "size_bytes": 566028,
+   "duration_s": 30.0,
+   "width": 640,
+   "height": 360,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "35dcbeef2e79",
+   "title": "physics-resistance-video-void-20261222-page-fix3",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/35dcbeef2e79.mp4",
+   "size_bytes": 5398736,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8b7eec9c1015",
+   "title": "en-r7-brd-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/8b7eec9c1015.mp4",
+   "size_bytes": 244460,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5dfd49892c17",
+   "title": "zh-r7-cut-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5dfd49892c17.mp4",
+   "size_bytes": 509389,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d8070c1744fe",
+   "title": "d8070c1744fe",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d8070c1744fe.mp4",
+   "size_bytes": 586826,
+   "duration_s": 30.008,
+   "width": 640,
+   "height": 360,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "529c9e2e4c9a",
+   "title": "physics-resistance-video-void-20261222-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/529c9e2e4c9a.mp4",
+   "size_bytes": 5343831,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "82d173a1763a",
+   "title": "en-r7-cut-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/82d173a1763a.mp4",
+   "size_bytes": 257029,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "772de33c36be",
+   "title": "zh-r7-iso-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/772de33c36be.mp4",
+   "size_bytes": 451758,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "467d71435f0b",
+   "title": "467d71435f0b",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/467d71435f0b.mp4",
+   "size_bytes": 628731,
+   "duration_s": 30.016,
+   "width": 640,
+   "height": 360,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "09d74c7e25f3",
+   "title": "physics-resistance-video-void-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/09d74c7e25f3.mp4",
+   "size_bytes": 5280628,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "5a64193b80ba",
+   "title": "en-r7-data-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5a64193b80ba.mp4",
+   "size_bytes": 253315,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c2a9338d5fc1",
+   "title": "zh-r7-map-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c2a9338d5fc1.mp4",
+   "size_bytes": 299231,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "cc9d4607683e",
+   "title": "cc9d4607683e",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/cc9d4607683e.mp4",
+   "size_bytes": 572252,
+   "duration_s": 30.03,
+   "width": 640,
+   "height": 360,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "64dc87f163b2",
+   "title": "physics-resistance-video-voidb-20261223-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/64dc87f163b2.mp4",
+   "size_bytes": 7581241,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "92bc68d7c147",
+   "title": "en-r7-film-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/92bc68d7c147.mp4",
+   "size_bytes": 343409,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c5a95afa7b57",
+   "title": "zh-r7-min-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c5a95afa7b57.mp4",
+   "size_bytes": 296766,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "fb2953d7cfe9",
+   "title": "fb2953d7cfe9",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/fb2953d7cfe9.mp4",
+   "size_bytes": 1695011,
+   "duration_s": 48.5,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "2a47d5d238ee",
+   "title": "physics-resistance-video-voidb-20261223",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2a47d5d238ee.mp4",
+   "size_bytes": 7414992,
+   "duration_s": 135.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "38e393869d48",
+   "title": "en-r7-inv-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/38e393869d48.mp4",
+   "size_bytes": 255717,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7f1bbb211c9f",
+   "title": "zh-r7-one-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7f1bbb211c9f.mp4",
+   "size_bytes": 508440,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6bb303f063ca",
+   "title": "6bb303f063ca",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6bb303f063ca.mp4",
+   "size_bytes": 5944458,
+   "duration_s": 50.453,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4d25c4d97b7a",
+   "title": "physics-resistance-video-v2circuit-20261218-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4d25c4d97b7a.mp4",
+   "size_bytes": 7045422,
+   "duration_s": 135.808,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5de296d0d0c1",
+   "title": "en-r7-pix-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5de296d0d0c1.mp4",
+   "size_bytes": 224964,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "4b1dcc5ee12f",
+   "title": "zh-r7-pix-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4b1dcc5ee12f.mp4",
+   "size_bytes": 230746,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1bc87e99a940",
+   "title": "physics-resistance-video-v2-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1bc87e99a940.mp4",
+   "size_bytes": 6512595,
+   "duration_s": 135.844,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "7eb37a382d82",
+   "title": "en-r7-pop-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7eb37a382d82.mp4",
+   "size_bytes": 226459,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6afd81e4c772",
+   "title": "zh-r7-pop-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6afd81e4c772.mp4",
+   "size_bytes": 439794,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d54ddd9122f7",
+   "title": "physics-resistance-video-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d54ddd9122f7.mp4",
+   "size_bytes": 7787915,
+   "duration_s": 135.919,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "91351443696a",
+   "title": "en-r7-tel-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/91351443696a.mp4",
+   "size_bytes": 272233,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "998c3961d40f",
+   "title": "zh-r7-swi-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/998c3961d40f.mp4",
+   "size_bytes": 422094,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "019cda1fb263",
+   "title": "physics-tir-video-beam-20261218-fix20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/019cda1fb263.mp4",
+   "size_bytes": 5944701,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "788e4f1efd7f",
+   "title": "en-r7-var-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/788e4f1efd7f.mp4",
+   "size_bytes": 248517,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "d9c224a8d8f0",
+   "title": "zh-r7-web-proof-20261219",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d9c224a8d8f0.mp4",
+   "size_bytes": 422489,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a36ca86d18d7",
+   "title": "physics-tir-video-beam-20261218-fix20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a36ca86d18d7.mp4",
+   "size_bytes": 6092399,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "049bb9c5ec7d",
+   "title": "en-rap-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/049bb9c5ec7d.mp4",
+   "size_bytes": 2960081,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ef98fda2efae",
+   "title": "zh-style-b2-20261217-draft",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ef98fda2efae.mp4",
+   "size_bytes": 647702,
+   "duration_s": 25.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "dd7cef5a28c0",
+   "title": "physics-tir-video-beam-20261218-page-fix20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/dd7cef5a28c0.mp4",
+   "size_bytes": 7465531,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "fd14951d58fd",
+   "title": "en-space-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/fd14951d58fd.mp4",
+   "size_bytes": 1542330,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "eb0756e45e2d",
+   "title": "zh-style-b2-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/eb0756e45e2d.mp4",
+   "size_bytes": 1526476,
+   "duration_s": 25.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "07bfa0d67d1a",
+   "title": "physics-tir-video-beam-20261218-page-fix20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/07bfa0d67d1a.mp4",
+   "size_bytes": 7638058,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c216e251cfde",
+   "title": "en-stp-proof-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c216e251cfde.mp4",
+   "size_bytes": 1534839,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6e84e9dc0ffd",
+   "title": "zh-style-b3-20261217-draft",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/6e84e9dc0ffd.mp4",
+   "size_bytes": 621671,
+   "duration_s": 25.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "58b43bbb0c9d",
+   "title": "physics-tir-video-beam-20261218-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/58b43bbb0c9d.mp4",
+   "size_bytes": 6222476,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1feb0c408388",
+   "title": "zh-style-b3-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1feb0c408388.mp4",
+   "size_bytes": 2494449,
+   "duration_s": 25.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "cb0ed2aa9910",
+   "title": "en-a-sample-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/cb0ed2aa9910.mp4",
+   "size_bytes": 2275084,
+   "duration_s": 32.982,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1fd610a07b0e",
+   "title": "physics-tir-video-beam-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1fd610a07b0e.mp4",
+   "size_bytes": 5070115,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "eb518b8253e9",
+   "title": "zh-style-sample-20261217-draft",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/eb518b8253e9.mp4",
+   "size_bytes": 1206637,
+   "duration_s": 25.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "926bc4c6c563",
+   "title": "en-b-sample-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/926bc4c6c563.mp4",
+   "size_bytes": 2301928,
+   "duration_s": 32.982,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "79b0a3713463",
+   "title": "physics-tir-video-c2-20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/79b0a3713463.mp4",
+   "size_bytes": 7183108,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0bd03966a067",
+   "title": "zh-style-sample-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0bd03966a067.mp4",
+   "size_bytes": 1984693,
+   "duration_s": 25.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "78019dca2e73",
+   "title": "en-hero-sample-20261217-archived",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/78019dca2e73.mp4",
+   "size_bytes": 2522815,
+   "duration_s": 32.982,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "627fb3a09dce",
+   "title": "physics-tir-video-c2-20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/627fb3a09dce.mp4",
+   "size_bytes": 5855348,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "ddf6ddd5e0d5",
+   "title": "en-style-a2-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ddf6ddd5e0d5.mp4",
+   "size_bytes": 2259320,
+   "duration_s": 32.98,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7d2329154005",
+   "title": "physics-tir-video-v1-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7d2329154005.mp4",
+   "size_bytes": 3425720,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "70c85199d4e1",
+   "title": "zh-o-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/70c85199d4e1.mp4",
+   "size_bytes": 10752728,
+   "duration_s": 183.51,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "965c683fefe2",
+   "title": "en-style-a2-draft-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/965c683fefe2.mp4",
+   "size_bytes": 965460,
+   "duration_s": 32.981,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "d85d0e9dec4c",
+   "title": "physics-tir-video-void-20261222-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d85d0e9dec4c.mp4",
+   "size_bytes": 6254997,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "264614cb8669",
+   "title": "zh-shouzhudaitu-video-v1-20261216",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/264614cb8669.mp4",
+   "size_bytes": 5591307,
+   "duration_s": 183.733,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "3be62c0b970a",
+   "title": "en-style-a3-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3be62c0b970a.mp4",
+   "size_bytes": 1434306,
+   "duration_s": 32.98,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b5dd6c4c4941",
+   "title": "physics-tir-video-void-20261222",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/b5dd6c4c4941.mp4",
+   "size_bytes": 4645363,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "a79fa2c29133",
+   "title": "zh-n-full-20261218-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a79fa2c29133.mp4",
+   "size_bytes": 37282215,
+   "duration_s": 189.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "7435ff85b61e",
+   "title": "en-style-a3-draft-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7435ff85b61e.mp4",
+   "size_bytes": 972803,
+   "duration_s": 32.981,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "452084975cd2",
+   "title": "physics-tir-video-voidb-20261223-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/452084975cd2.mp4",
+   "size_bytes": 6412076,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e16d62cf1844",
+   "title": "zh-n-full-20261218-pub",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/e16d62cf1844.mp4",
+   "size_bytes": 23547014,
+   "duration_s": 189.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "60c9ddcfbef6",
+   "title": "en-style-sample-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/60c9ddcfbef6.mp4",
+   "size_bytes": 2663799,
+   "duration_s": 32.98,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9f6d6f2a3114",
+   "title": "physics-tir-video-voidb-20261223",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9f6d6f2a3114.mp4",
+   "size_bytes": 4711987,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "3cc73c3dc625",
+   "title": "zh-n-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3cc73c3dc625.mp4",
+   "size_bytes": 39264077,
+   "duration_s": 189.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "eea9868577c8",
+   "title": "en-style-sample-draft-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/eea9868577c8.mp4",
+   "size_bytes": 2091065,
+   "duration_s": 32.98,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "df54cac12532",
+   "title": "zh-one-full-20261220-lanczos",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/df54cac12532.mp4",
+   "size_bytes": 5465574,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "3cefe25db34a",
+   "title": "physics-explainer-redo-20261226-1080",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3cefe25db34a.mp4",
+   "size_bytes": 44121171,
+   "duration_s": 692.533,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "ecef2907d0d0",
+   "title": "en-relative-clause-video-v1-20261217",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/ecef2907d0d0.mp4",
+   "size_bytes": 3645303,
+   "duration_s": 132.2,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "9344d00bc918",
+   "title": "zh-one-full-20261220-p1fix20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9344d00bc918.mp4",
+   "size_bytes": 7458858,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "0ddb1ff58fa7",
+   "title": "physics-explainer-redo-20261226-phone",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/0ddb1ff58fa7.mp4",
+   "size_bytes": 44338293,
+   "duration_s": 692.533,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "1ec8c6324cf8",
+   "title": "en-cir-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1ec8c6324cf8.mp4",
+   "size_bytes": 7487357,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "3bfea5a6e7ea",
+   "title": "zh-one-full-20261220-p1fix20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/3bfea5a6e7ea.mp4",
+   "size_bytes": 7764191,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "783089815552",
+   "title": "physics-explainer-redo-20261226",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/783089815552.mp4",
+   "size_bytes": 44126343,
+   "duration_s": 692.533,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "4d96532f3d2c",
+   "title": "en-gam-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/4d96532f3d2c.mp4",
+   "size_bytes": 7804800,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5d6a6174dbda",
+   "title": "zh-one-full-20261220-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/5d6a6174dbda.mp4",
+   "size_bytes": 7788026,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "c96a2509639c",
+   "title": "physics-explainer-20261225",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c96a2509639c.mp4",
+   "size_bytes": 28578065,
+   "duration_s": 692.567,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "cbcdc7e158cc",
+   "title": "en-inv-full-20261220-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/cbcdc7e158cc.mp4",
+   "size_bytes": 3705825,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a1301e596b29",
+   "title": "zh-one-full-20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/a1301e596b29.mp4",
+   "size_bytes": 8140897,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "13265987ba88",
+   "title": "physics-export2-20261225",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "physics"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/13265987ba88.mp4",
+   "size_bytes": 19787624,
+   "duration_s": 692.567,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "d35290d96058",
+   "title": "en-inv-full-20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/d35290d96058.mp4",
+   "size_bytes": 6083344,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "cf5d5ca3bdea",
+   "title": "zh-swi-full-20261220-fix20261221-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/cf5d5ca3bdea.mp4",
+   "size_bytes": 6288545,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7a2d31150463",
+   "title": "en-mag-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/7a2d31150463.mp4",
+   "size_bytes": 6262796,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "119804c31762",
+   "title": "zh-swi-full-20261220-fix20261221",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/119804c31762.mp4",
+   "size_bytes": 5503707,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "362b741a3765",
+   "title": "en-pirate-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/362b741a3765.mp4",
+   "size_bytes": 7115743,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "194cb0d0d1a8",
+   "title": "zh-swi-full-20261220-lanczos",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/194cb0d0d1a8.mp4",
+   "size_bytes": 8245339,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1ab5ae65b775",
+   "title": "en-pix-full-20261220-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/1ab5ae65b775.mp4",
+   "size_bytes": 8099165,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "de02eca29f79",
+   "title": "zh-swi-full-20261220-page",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/de02eca29f79.mp4",
+   "size_bytes": 5760029,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9d276fb12a1f",
+   "title": "en-pix-full-20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/9d276fb12a1f.mp4",
+   "size_bytes": 6277500,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "2ad9a3085132",
+   "title": "zh-swi-full-20261220",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/2ad9a3085132.mp4",
+   "size_bytes": 7709504,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "11394d46ff5e",
+   "title": "en-rap-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/11394d46ff5e.mp4",
+   "size_bytes": 12934374,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "c3239628a073",
+   "title": "en-stp-full-20261218",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v2/c3239628a073.mp4",
+   "size_bytes": 5333507,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "transcode"
+  },
+  {
+   "media_id": "a865e31bb3b1",
+   "title": "zh-hero-sample-20261217-archived",
+   "grade": "A",
+   "owner": null,
+   "reason": "ffprobe失败/源损坏",
+   "url": null,
+   "size_bytes": null,
+   "duration_s": null,
+   "width": null,
+   "height": null,
+   "status": "源文件缺失/损坏，未托管",
+   "action": "missing"
   }
  ]
 }

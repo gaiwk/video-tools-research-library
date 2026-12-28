@@ -24,9 +24,11 @@
    "B": 3132
   },
   "status_counts": {
-   "已登记待托管": 12722,
-   "源损坏": 5,
-   "不公开（敏感登记）": 65
+   "已登记待托管": 12318,
+   "不公开（敏感登记）": 65,
+   "已托管可播": 403,
+   "源文件缺失/损坏，未托管": 1,
+   "源损坏": 5
   },
   "sensitive_redacted": 65,
   "notes": [
@@ -36,7 +38,7 @@
    "公开版已移除本地路径字段，join键为media_id",
    "已托管条目带url（Release直链）"
   ],
-  "hosted_count": 112
+  "hosted_count": 429
  },
  "shards": [
   {
@@ -67,7 +69,7 @@
    "file": "media-registry/video-A-1.json",
    "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/video-A-1.json",
    "count": 261,
-   "bytes": 94318
+   "bytes": 120496
   },
   {
    "file": "media-registry/video-B-1.json",
@@ -79,7 +81,7 @@
    "file": "media-registry/video-S-1.json",
    "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/video-S-1.json",
    "count": 143,
-   "bytes": 63510
+   "bytes": 69999
   }
  ],
  "total": 12792
