@@ -1,0 +1,2009 @@
+{
+ "meta": {
+  "generated": "2026-12-28",
+  "total": 112,
+  "hosted": 112,
+  "total_bytes": 381660687,
+  "note": "S/A档样片Release直链，video src直挂（无CORS不可fetch）；文件名=media_id脱敏命名"
+ },
+ "items": [
+  {
+   "media_id": "b467c45be556",
+   "title": "B1 极简手绘",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/b467c45be556.mp4",
+   "size_bytes": 1461483,
+   "duration_s": 16.167,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "57f85176a79f",
+   "title": "B2 彩色手绘",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/57f85176a79f.mp4",
+   "size_bytes": 1859044,
+   "duration_s": 15.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6e93b153abf1",
+   "title": "B3 复古电视",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/6e93b153abf1.mp4",
+   "size_bytes": 994770,
+   "duration_s": 14.61,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "210e83fff7a1",
+   "title": "B5 角色讲解",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/210e83fff7a1.mp4",
+   "size_bytes": 2777296,
+   "duration_s": 14.61,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5d4b11574b36",
+   "title": "B6 Studio62（preview）",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/5d4b11574b36.mp4",
+   "size_bytes": 2146333,
+   "duration_s": 15.0,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "695b94899fff",
+   "title": "B7 像素剧场",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/695b94899fff.mp4",
+   "size_bytes": 421823,
+   "duration_s": 15.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "140a6c4ecb70",
+   "title": "B9 白板",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/140a6c4ecb70.mp4",
+   "size_bytes": 340316,
+   "duration_s": 15.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "44312467167f",
+   "title": "B10 生活哲思竖屏",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸B组导演重出",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/44312467167f.mp4",
+   "size_bytes": 1899085,
+   "duration_s": 15.0,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "3902fe682075",
+   "title": "motion+Remotion版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/3902fe682075.mp4",
+   "size_bytes": 922760,
+   "duration_s": 15.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "2cdf54abe1c2",
+   "title": "Cinetic版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/2cdf54abe1c2.mp4",
+   "size_bytes": 1627108,
+   "duration_s": 15.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9d1804735720",
+   "title": "Sculta版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/魔法黑圆纸同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/9d1804735720.mp4",
+   "size_bytes": 1157171,
+   "duration_s": 15.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ea8f2f194f9a",
+   "title": "比特币白板版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/ea8f2f194f9a.mp4",
+   "size_bytes": 5613980,
+   "duration_s": 25.667,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e247f7181724",
+   "title": "比特币Sculta版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/e247f7181724.mp4",
+   "size_bytes": 3045035,
+   "duration_s": 25.608,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8653e1fca939",
+   "title": "比特币motion版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8653e1fca939.mp4",
+   "size_bytes": 3464020,
+   "duration_s": 27.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "bfc5ad5c681a",
+   "title": "比特币白板+motion版（白板+motion）",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/bfc5ad5c681a.mp4",
+   "size_bytes": 3564605,
+   "duration_s": 27.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "3763f1f98f86",
+   "title": "比特币风格契约版24s",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币同题对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/3763f1f98f86.mp4",
+   "size_bytes": 2967295,
+   "duration_s": 24.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c225f77c7cc9",
+   "title": "finance-diorama-3d",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币金融5风",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/c225f77c7cc9.mp4",
+   "size_bytes": 4629651,
+   "duration_s": 20.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "629acf260d2f",
+   "title": "coldfusion-empire",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币金融5风",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/629acf260d2f.mp4",
+   "size_bytes": 5492463,
+   "duration_s": 20.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8a9db7bd608f",
+   "title": "lemmino-noir-dossier",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/比特币金融5风",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8a9db7bd608f.mp4",
+   "size_bytes": 4733187,
+   "duration_s": 20.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "2e376f7a7879",
+   "title": "折射 route-A Explainer版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/2e376f7a7879.mp4",
+   "size_bytes": 1494641,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a560bee081ef",
+   "title": "折射 intuitive-3d-physics版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/a560bee081ef.mp4",
+   "size_bytes": 1340883,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6a0f166c3b2a",
+   "title": "折射 engineering-force-diagram版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/6a0f166c3b2a.mp4",
+   "size_bytes": 2230231,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "161ed3cb56bf",
+   "title": "折射 teded版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/161ed3cb56bf.mp4",
+   "size_bytes": 2672648,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "6c509257f173",
+   "title": "折射 Concat导演版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/6c509257f173.mp4",
+   "size_bytes": 4298795,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "e24bfcb672b2",
+   "title": "折射 stickman白板版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/e24bfcb672b2.mp4",
+   "size_bytes": 147050,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8273a7c3054d",
+   "title": "折射 nicovance-2.5d版",
+   "grade": "S",
+   "owner": null,
+   "reason": "今日样片/折射两路对照",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8273a7c3054d.mp4",
+   "size_bytes": 2528872,
+   "duration_s": 10.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c5e1a69efcc0",
+   "title": "product-bangmotion-trial-l1",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/c5e1a69efcc0.mp4",
+   "size_bytes": 883157,
+   "duration_s": 2.018,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8fe789cf3271",
+   "title": "k12-fastmode-compare-20261216",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8fe789cf3271.mp4",
+   "size_bytes": 346590,
+   "duration_s": 10.633,
+   "width": 640,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "7bd42641f089",
+   "title": "cpp3d-crossborder-20261227",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t049",
+    "tool_name": "cpp-3d-styles",
+    "cluster": "3D场景引擎",
+    "guess": "cpp3d"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/7bd42641f089.mp4",
+   "size_bytes": 5230028,
+   "duration_s": 12.0,
+   "width": 1024,
+   "height": 576,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "0e3431d24ef8",
+   "title": "0e3431d24ef8",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/git-deploy"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/0e3431d24ef8.mp4",
+   "size_bytes": 5831092,
+   "duration_s": 13.433,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "2224f95e4082",
+   "title": "explainer-geyuan-pi-16x9-1080p-20261222",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t170",
+    "tool_name": "explainer-video",
+    "cluster": "模板讲解视频",
+    "guess": "explainer"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/2224f95e4082.mp4",
+   "size_bytes": 1713775,
+   "duration_s": 14.6,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7f3e54cbe432",
+   "title": "jitu",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t184",
+    "tool_name": "OpenFilm",
+    "cluster": "代码渲染视频引擎",
+    "guess": "openfilm"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/7f3e54cbe432.mp4",
+   "size_bytes": 395930,
+   "duration_s": 15.0,
+   "width": 960,
+   "height": 540,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a1a558113e06",
+   "title": "001-bauhaus",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t135",
+    "tool_name": "design-style",
+    "cluster": "动效风格库",
+    "guess": "design-style"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/a1a558113e06.mp4",
+   "size_bytes": 1146299,
+   "duration_s": 15.019,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "9f8f4e209f3e",
+   "title": "14-openverse",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t202",
+    "tool_name": "video35-all",
+    "cluster": "代码渲染视频引擎",
+    "guess": "video35-all"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/9f8f4e209f3e.mp4",
+   "size_bytes": 3627901,
+   "duration_s": 15.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "dae11acfba54",
+   "title": "apple-subtitled",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t197",
+    "tool_name": "storybook-skill（guiji-storybook-english）",
+    "cluster": "K12/英语视频*",
+    "guess": "storybook-skill"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/dae11acfba54.mp4",
+   "size_bytes": 7635685,
+   "duration_s": 17.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b42b103c33c9",
+   "title": "chicken-rabbit-35-94-film",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t160",
+    "tool_name": "ai-edu-6",
+    "cluster": "其他",
+    "guess": "ai-edu-6"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/b42b103c33c9.mp4",
+   "size_bytes": 338137,
+   "duration_s": 17.874,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "4f86bc1cb363",
+   "title": "video",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t142",
+    "tool_name": "lemo-opuscar",
+    "cluster": "动效风格库",
+    "guess": "lemo-opuscar"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/4f86bc1cb363.mp4",
+   "size_bytes": 5305383,
+   "duration_s": 19.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "4ca7b6cf2eca",
+   "title": "samples_dual_role",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t182",
+    "tool_name": "ok-rea-video",
+    "cluster": "实拍素材组装",
+    "guess": "rea-video"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/4ca7b6cf2eca.mp4",
+   "size_bytes": 968133,
+   "duration_s": 19.05,
+   "width": 480,
+   "height": 854,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a40facc3f3f6",
+   "title": "openscreen-demo-20261226",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "openscreen"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/a40facc3f3f6.mp4",
+   "size_bytes": 2475687,
+   "duration_s": 19.067,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "da3c8f2cbb6b",
+   "title": "just-demo",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t027",
+    "tool_name": "just",
+    "cluster": "开发辅助",
+    "guess": "just"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/da3c8f2cbb6b.mp4",
+   "size_bytes": 200399,
+   "duration_s": 20.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7060177c91f4",
+   "title": "light-effects-proof-20261216",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "light"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/7060177c91f4.mp4",
+   "size_bytes": 974428,
+   "duration_s": 20.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "066476233bae",
+   "title": "AreaInfographic",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t177",
+    "tool_name": "k12-manim-mvp",
+    "cluster": "模板讲解视频",
+    "guess": "k12-manim-mvp"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/066476233bae.mp4",
+   "size_bytes": 564655,
+   "duration_s": 20.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "04d325fc4dab",
+   "title": "combo-raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未公开归类",
+    "guess": "ai-animation-15-cloud"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/04d325fc4dab.mp4",
+   "size_bytes": 1590833,
+   "duration_s": 21.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8c884a758253",
+   "title": "testfilm_v1",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t162",
+    "tool_name": "anything2explainer",
+    "cluster": "模板讲解视频",
+    "guess": "anything2explainer"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8c884a758253.mp4",
+   "size_bytes": 2620680,
+   "duration_s": 21.717,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c61f13a442f4",
+   "title": "crossborder",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t207",
+    "tool_name": "Bloodshot",
+    "cluster": "其他",
+    "guess": "bloodshot-crossborder"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/c61f13a442f4.mp4",
+   "size_bytes": 6129089,
+   "duration_s": 22.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "ed46d2cda17a",
+   "title": "clip",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t165",
+    "tool_name": "claude-video-editing-skills",
+    "cluster": "实拍素材组装",
+    "guess": "claude-video-editing-skills"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/ed46d2cda17a.mp4",
+   "size_bytes": 750868,
+   "duration_s": 29.467,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "1a5c10144429",
+   "title": "stripe-frozen",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "director-top5-20261227"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/1a5c10144429.mp4",
+   "size_bytes": 2258125,
+   "duration_s": 30.0,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "da528fc1754a",
+   "title": "bench-1080p-fast",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "proactivity"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/da528fc1754a.mp4",
+   "size_bytes": 2288736,
+   "duration_s": 30.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "4c6d5d0fea54",
+   "title": "mc-full",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t140",
+    "tool_name": "heli-6-types + heli-motion-sample（多目录合并，无根报告/子报告）",
+    "cluster": "动效风格库",
+    "guess": "heli-6-types"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/4c6d5d0fea54.mp4",
+   "size_bytes": 663083,
+   "duration_s": 30.133,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ca82933eee9f",
+   "title": "talkcraft-30s",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12-tool-tests"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/ca82933eee9f.mp4",
+   "size_bytes": 2082168,
+   "duration_s": 31.915,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "87077545480f",
+   "title": "stickman-crossborder-20261227",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t196",
+    "tool_name": "stickman-video-director（stickman + stickman-zeroapi 合并）",
+    "cluster": "白板手绘视频",
+    "guess": "stickman"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/87077545480f.mp4",
+   "size_bytes": 905323,
+   "duration_s": 36.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "86e127cd54d9",
+   "title": "video",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "stickman-zeroapi"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/86e127cd54d9.mp4",
+   "size_bytes": 302611,
+   "duration_s": 36.0,
+   "width": 720,
+   "height": 1280,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "bcc7aaca5955",
+   "title": "film1-inkpress-template",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t199",
+    "tool_name": "video-shotcraft",
+    "cluster": "代码渲染视频引擎",
+    "guess": "video-shotcraft"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/bcc7aaca5955.mp4",
+   "size_bytes": 2477428,
+   "duration_s": 36.224,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "0af626ffa27e",
+   "title": "hook-vertical-1080x1920",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "hook"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/0af626ffa27e.mp4",
+   "size_bytes": 1598818,
+   "duration_s": 36.633,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "09c8dced3202",
+   "title": "sci-circuit-sample-20261218",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "sci"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/09c8dced3202.mp4",
+   "size_bytes": 3783807,
+   "duration_s": 36.9,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "95b046253b15",
+   "title": "ip-03-cart-abandonment-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip-03-cart-abandonment"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/95b046253b15.mp4",
+   "size_bytes": 2119882,
+   "duration_s": 40.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "100de5637700",
+   "title": "ContrastParentsVsMe",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t166",
+    "tool_name": "contrast-parents-vs-me",
+    "cluster": "模板讲解视频",
+    "guess": "contrast-parents-vs-me"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/100de5637700.mp4",
+   "size_bytes": 4905993,
+   "duration_s": 42.1,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "d228eae0f595",
+   "title": "m2",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t009",
+    "tool_name": "Obscura",
+    "cluster": "浏览器抓取提取",
+    "guess": "obscura"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/d228eae0f595.mp4",
+   "size_bytes": 1676533,
+   "duration_s": 44.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "b0e17747bee0",
+   "title": "video",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t205",
+    "tool_name": "viral-shorts-samples",
+    "cluster": "模板讲解视频",
+    "guess": "viral-shorts-samples"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/b0e17747bee0.mp4",
+   "size_bytes": 1094587,
+   "duration_s": 44.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "d303d5412157",
+   "title": "kuajing-order-journey-cleanvector-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "kuajing"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/d303d5412157.mp4",
+   "size_bytes": 3828372,
+   "duration_s": 45.033,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "dbb552dd014f",
+   "title": "harness2-video",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t104",
+    "tool_name": "harness2",
+    "cluster": "Agent治理",
+    "guess": "harness2"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/dbb552dd014f.mp4",
+   "size_bytes": 2989993,
+   "duration_s": 47.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "b6fc38e89d99",
+   "title": "final_no_subs",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t201",
+    "tool_name": "video-use",
+    "cluster": "实拍素材组装",
+    "guess": "video-use"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/b6fc38e89d99.mp4",
+   "size_bytes": 1918908,
+   "duration_s": 48.2,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8b01848fdfbf",
+   "title": "jitu-tonglong",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12-animation-test"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8b01848fdfbf.mp4",
+   "size_bytes": 1695010,
+   "duration_s": 48.5,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7eec8e751c53",
+   "title": "xiqian-cosmos-20261226",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "xiqian"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/7eec8e751c53.mp4",
+   "size_bytes": 4334954,
+   "duration_s": 52.767,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "64162b710ec7",
+   "title": "JituPremium",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t176",
+    "tool_name": "k12-jitu-premium",
+    "cluster": "模板讲解视频",
+    "guess": "k12-jitu-premium"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/64162b710ec7.mp4",
+   "size_bytes": 1577412,
+   "duration_s": 55.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ee35402c23ec",
+   "title": "ip-07-lock-fx-finance-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip-07-finance"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/ee35402c23ec.mp4",
+   "size_bytes": 6368924,
+   "duration_s": 55.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "c74130042ffe",
+   "title": "video-only",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "实拍素材组装",
+    "guess": "ip-07-realfootage-full"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/c74130042ffe.mp4",
+   "size_bytes": 4957540,
+   "duration_s": 55.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "4eb2566d64f4",
+   "title": "JituPremium",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t181",
+    "tool_name": "manimgx",
+    "cluster": "代码渲染视频引擎",
+    "guess": "manimgx"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/4eb2566d64f4.mp4",
+   "size_bytes": 982694,
+   "duration_s": 55.033,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5a108dca33d0",
+   "title": "usdt-mixer-cosmos-20261226",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "usdt"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/5a108dca33d0.mp4",
+   "size_bytes": 5526814,
+   "duration_s": 55.951,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "cb8a88184475",
+   "title": "wechat-checkout-design-video-KOKORO",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t090",
+    "tool_name": "VibeVoice-TTS-1.5B",
+    "cluster": "TTS语音克隆",
+    "guess": "vibevoice-tts"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/cb8a88184475.mp4",
+   "size_bytes": 7509891,
+   "duration_s": 60.5,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "00fd14ca1c5c",
+   "title": "jitu-ai-video-factory-v2",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t161",
+    "tool_name": "ai-video-factory",
+    "cluster": "代码渲染视频引擎",
+    "guess": "ai-video-factory"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/00fd14ca1c5c.mp4",
+   "size_bytes": 7562082,
+   "duration_s": 61.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "1f623b7cfe02",
+   "title": "video-only",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "实拍素材组装",
+    "guess": "ip-08-realfootage"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/1f623b7cfe02.mp4",
+   "size_bytes": 7621953,
+   "duration_s": 62.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "5ab7d001507c",
+   "title": "convex-lens-explainer-sample-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "convex"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/5ab7d001507c.mp4",
+   "size_bytes": 2990035,
+   "duration_s": 66.5,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "56e94a62a775",
+   "title": "example",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t076",
+    "tool_name": "OpenCreator（KrillinAI）",
+    "cluster": "TTS合成配音",
+    "guess": "opencreator"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/56e94a62a775.mp4",
+   "size_bytes": 11882782,
+   "duration_s": 73.877,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "815e3d474655",
+   "title": "815e3d474655",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/815e3d474655.mp4",
+   "size_bytes": 6970773,
+   "duration_s": 76.672,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "d12f5fe9c3f9",
+   "title": "ip-04-shopify-payments-china-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip-04-shopify-payments-china"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/d12f5fe9c3f9.mp4",
+   "size_bytes": 3209747,
+   "duration_s": 81.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "13eb949e9dfc",
+   "title": "ip-05-paypal-21-days-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip-05-paypal-21-days"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/13eb949e9dfc.mp4",
+   "size_bytes": 2840262,
+   "duration_s": 81.7,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "f39c77e5a54b",
+   "title": "lever-principle-video-20261213",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "lever"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/f39c77e5a54b.mp4",
+   "size_bytes": 1488650,
+   "duration_s": 85.973,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "c16ca96f9c61",
+   "title": "video-naked",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "实拍素材组装",
+    "guess": "ip-10-realfootage"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/c16ca96f9c61.mp4",
+   "size_bytes": 7699637,
+   "duration_s": 86.3,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "1eea74c1175e",
+   "title": "douyin-pilot-v5-huakou-20261225",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "douyin"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/1eea74c1175e.mp4",
+   "size_bytes": 4082452,
+   "duration_s": 93.333,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "8dbdae2d5a22",
+   "title": "video-only",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "实拍素材组装",
+    "guess": "ip-09-realfootage"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/8dbdae2d5a22.mp4",
+   "size_bytes": 9899057,
+   "duration_s": 94.266,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "08103e2eff00",
+   "title": "pythagoras-zhaoshuang-video-20261213",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "pythagoras"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/08103e2eff00.mp4",
+   "size_bytes": 1772423,
+   "duration_s": 104.452,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "9707681660cc",
+   "title": "archimedes-123-video-20261213",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "archimedes"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/9707681660cc.mp4",
+   "size_bytes": 5343407,
+   "duration_s": 110.32,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "655a7a32fd33",
+   "title": "ip-06-visa-vamp",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "ip"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/655a7a32fd33.mp4",
+   "size_bytes": 3724481,
+   "duration_s": 112.7,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "df5f362cdc3f",
+   "title": "ip-06-visa-vamp-pre",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "cross-border-payment-ip-library"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/df5f362cdc3f.mp4",
+   "size_bytes": 3730190,
+   "duration_s": 112.7,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "76c53e5c1c7f",
+   "title": "buoyancy-video-v3-20261215",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "buoyancy"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/76c53e5c1c7f.mp4",
+   "size_bytes": 4114881,
+   "duration_s": 120.208,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "71d7fd5a5f74",
+   "title": "math-geyuan-video-v3-20261216",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "math"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/71d7fd5a5f74.mp4",
+   "size_bytes": 2719906,
+   "duration_s": 142.201,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "ec5454ceab83",
+   "title": "en-brk-full-20261218",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "en"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/ec5454ceab83.mp4",
+   "size_bytes": 8349268,
+   "duration_s": 142.267,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "a58b735c7a68",
+   "title": "chem-ethanol-video-beam-20261218-fix20261220",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "chem"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/a58b735c7a68.mp4",
+   "size_bytes": 8735516,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "179e86533d6b",
+   "title": "before-grid-r3",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12-physics-defects-20261220"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/179e86533d6b.mp4",
+   "size_bytes": 7884880,
+   "duration_s": 153.933,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "0b400abc1e80",
+   "title": "master-horizontal-1920x1080",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "master"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/0b400abc1e80.mp4",
+   "size_bytes": 5194361,
+   "duration_s": 156.467,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "1888943f9c93",
+   "title": "mixed_beam",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t056",
+    "tool_name": "Sculta（wrong-nebula/sculta，原 Forma，GPL-3.0 Rust 无头 3D 引擎）",
+    "cluster": "3D场景引擎",
+    "guess": "sculta-test"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/1888943f9c93.mp4",
+   "size_bytes": 5069409,
+   "duration_s": 178.1,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "d8f89c24c8ac",
+   "title": "video_full",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12-zh"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/d8f89c24c8ac.mp4",
+   "size_bytes": 2003061,
+   "duration_s": 183.733,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "98bca93b775e",
+   "title": "zhn-direct-page",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "goals"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/98bca93b775e.mp4",
+   "size_bytes": 37278399,
+   "duration_s": 189.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "c9dd7a72bf91",
+   "title": "zh-one-camv2",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "k12-designs"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/c9dd7a72bf91.mp4",
+   "size_bytes": 8027032,
+   "duration_s": 189.967,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "cec741613691",
+   "title": "zh-m-full-20261218",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "zh"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/cec741613691.mp4",
+   "size_bytes": 11389108,
+   "duration_s": 190.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "18b99ec25f32",
+   "title": "test-video",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t004",
+    "tool_name": "browserr",
+    "cluster": "浏览器抓取提取",
+    "guess": "browserr"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/18b99ec25f32.mp4",
+   "size_bytes": 969201,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5a88c76bfd8e",
+   "title": "source",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t171",
+    "tool_name": "ffmpeg-skill + ffmpeg-skill-4x + ffmpeg-skill-43x（多目录合并）",
+    "cluster": "实拍素材组装",
+    "guess": "ffmpeg-skill"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/5a88c76bfd8e.mp4",
+   "size_bytes": 3871245,
+   "duration_s": 10.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "b6a1c4e0fc5e",
+   "title": "quiet-reels",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t171",
+    "tool_name": "ffmpeg-skill + ffmpeg-skill-4x + ffmpeg-skill-43x（多目录合并）",
+    "cluster": "实拍素材组装",
+    "guess": "ffmpeg-skill-4x"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/b6a1c4e0fc5e.mp4",
+   "size_bytes": 3032676,
+   "duration_s": 10.008,
+   "width": 1080,
+   "height": 1920,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "80d6c0e3a50a",
+   "title": "quiet",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t171",
+    "tool_name": "ffmpeg-skill + ffmpeg-skill-4x + ffmpeg-skill-43x（多目录合并）",
+    "cluster": "实拍素材组装",
+    "guess": "ffmpeg-skill-43x"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/80d6c0e3a50a.mp4",
+   "size_bytes": 3807909,
+   "duration_s": 10.008,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "d874b3020973",
+   "title": "demo-intro",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t136",
+    "tool_name": "effectcraft",
+    "cluster": "代码渲染视频引擎",
+    "guess": "effectcraft"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/d874b3020973.mp4",
+   "size_bytes": 280813,
+   "duration_s": 10.01,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "local-transcode(kaggle-quota-fallback)"
+  },
+  {
+   "media_id": "f7d15e5ddc15",
+   "title": "raw",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t049",
+    "tool_name": "cpp-3d-styles",
+    "cluster": "3D场景引擎",
+    "guess": "cpp-3d-styles"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/f7d15e5ddc15.mp4",
+   "size_bytes": 5135863,
+   "duration_s": 12.0,
+   "width": 1024,
+   "height": 576,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "5daa5a37b38e",
+   "title": "out",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t175",
+    "tool_name": "hyperframes + hyperframes-stack（多目录合并）",
+    "cluster": "代码渲染视频引擎",
+    "guess": "hyperframes"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/5daa5a37b38e.mp4",
+   "size_bytes": 560280,
+   "duration_s": 15.0,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "345521f18515",
+   "title": "final",
+   "grade": "S",
+   "owner": {
+    "tool_id": "t185",
+    "tool_name": "OpenMontage",
+    "cluster": "代码渲染视频引擎",
+    "guess": "openmontage"
+   },
+   "reason": "该工具/簇代表作（guess内最长成片）",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/345521f18515.mp4",
+   "size_bytes": 332789,
+   "duration_s": 22.033,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "e262e1a313ac",
+   "title": "product-isoinfographic-trial-l1",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/e262e1a313ac.mp4",
+   "size_bytes": 337147,
+   "duration_s": 2.033,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "1e6607a5f78a",
+   "title": "product-handdrawn-trial-l1",
+   "grade": "S",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "product"
+   },
+   "reason": "同题对照组交付/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/1e6607a5f78a.mp4",
+   "size_bytes": 789152,
+   "duration_s": 2.04,
+   "width": 1920,
+   "height": 1080,
+   "status": "已托管可播",
+   "action": "remux"
+  },
+  {
+   "media_id": "07adfe549c61",
+   "title": "04-per-character-rise",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "04"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/07adfe549c61.mp4",
+   "size_bytes": 129696,
+   "duration_s": 3.2,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "9642d75b8bff",
+   "title": "02-converging-arrows",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "02"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/9642d75b8bff.mp4",
+   "size_bytes": 72220,
+   "duration_s": 3.6,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "63b73e7c1aac",
+   "title": "07-strike-and-replace",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "07"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/63b73e7c1aac.mp4",
+   "size_bytes": 73299,
+   "duration_s": 3.8,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "f8a0693f6633",
+   "title": "01-number-counter",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "01"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/f8a0693f6633.mp4",
+   "size_bytes": 111571,
+   "duration_s": 4.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "7b635ed7b0af",
+   "title": "05-numbered-step-stack",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "05"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/7b635ed7b0af.mp4",
+   "size_bytes": 111356,
+   "duration_s": 4.2,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  },
+  {
+   "media_id": "93b6ec5b81df",
+   "title": "93b6ec5b81df",
+   "grade": "A",
+   "owner": {
+    "tool_id": null,
+    "tool_name": null,
+    "cluster": "未归类",
+    "guess": "research-library/deploy-archive"
+   },
+   "reason": "交付成片/样片墙成片",
+   "url": "https://github.com/gaiwk/video-tools-research-library/releases/download/media-v1/93b6ec5b81df.mp4",
+   "size_bytes": 54818,
+   "duration_s": 5.0,
+   "width": 1280,
+   "height": 720,
+   "status": "已托管可播",
+   "action": "copy"
+  }
+ ]
+}

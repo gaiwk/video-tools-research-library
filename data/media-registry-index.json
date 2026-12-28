@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "generated": "2026-12-28",
+  "counts": {
+   "video": 3536,
+   "image": 8676,
+   "contact_sheet": 580,
+   "total": 12792
+  },
+  "reconcile": "视频3536=phase1(293)+phase2(3272)条目按托管文件去重(3565-29重复)；图8676=源A档orig-online；接触表580=gallery-phase3",
+  "grade_rules": {
+   "S": "代表作+同题对照：同题关键词(stripe/bitcoin/magic/buoyancy/cosmos/usdt/kuajing/product/refraction/archimedes)命中且为交付/样片墙成片；或每tool_guess内时长最长(>=10s,非中间件)成片至多1支",
+   "A": "交付成片：交付成片+研究库样片墙其余视频；图片为源A档画廊图",
+   "B": "过程帧/接触表/分段/未交付样片/源损坏：登记在册不默默丢弃，接触表呈现"
+  },
+  "grade_counts": {
+   "S": 143,
+   "A": 8872,
+   "B": 3777
+  },
+  "video_grade_counts": {
+   "S": 143,
+   "A": 261,
+   "B": 3132
+  },
+  "status_counts": {
+   "已登记待托管": 12722,
+   "源损坏": 5,
+   "不公开（敏感登记）": 65
+  },
+  "sensitive_redacted": 65,
+  "notes": [
+   "无托管URL字段（旧托管地址含主机标识，公开版一律不带）",
+   "归属由cluster-media-map的tool_guess映射，未映射标未归类不硬挂",
+   "敏感类媒体65条（QR/订阅/节点/登录/注册/发票）标题路径打码、状态不公开，仅保留计数对账",
+   "公开版已移除本地路径字段，join键为media_id",
+   "已托管条目带url（Release直链）"
+  ],
+  "hosted_count": 112
+ },
+ "shards": [
+  {
+   "file": "media-registry/contact_sheet-B-1.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/contact_sheet-B-1.json",
+   "count": 580,
+   "bytes": 209971
+  },
+  {
+   "file": "media-registry/image-A-1.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/image-A-1.json",
+   "count": 5514,
+   "bytes": 1799867
+  },
+  {
+   "file": "media-registry/image-A-2.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/image-A-2.json",
+   "count": 3097,
+   "bytes": 1073472
+  },
+  {
+   "file": "media-registry/image-B-1.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/image-B-1.json",
+   "count": 65,
+   "bytes": 20265
+  },
+  {
+   "file": "media-registry/video-A-1.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/video-A-1.json",
+   "count": 261,
+   "bytes": 94318
+  },
+  {
+   "file": "media-registry/video-B-1.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/video-B-1.json",
+   "count": 3132,
+   "bytes": 1337130
+  },
+  {
+   "file": "media-registry/video-S-1.json",
+   "url": "https://raw.githubusercontent.com/gaiwk/video-tools-research-library/main/data/media-registry/video-S-1.json",
+   "count": 143,
+   "bytes": 63510
+  }
+ ],
+ "total": 12792
+}
